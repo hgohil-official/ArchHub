@@ -1,0 +1,927 @@
+[
+  {
+    "id": "solution-architect",
+    "label": "Solution Architect",
+    "icon": "target",
+    "summary": "Design end-to-end systems that meet functional and non-functional requirements across business domains.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "Architectural thinking, styles, and the vocabulary. Don't skip these.",
+        "picks": [
+          {
+            "title": "Fundamentals of Software Architecture",
+            "desc": "The reference text for architectural thinking, styles, and characteristics.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "C4 Model",
+            "desc": "Context → Containers → Components → Code. The lingua franca of architecture diagrams.",
+            "tags": [
+              "FRAMEWORK",
+              "BEGINNER"
+            ]
+          },
+          {
+            "title": "arc42 Template",
+            "desc": "A pragmatic template for architecture documentation.",
+            "tags": [
+              "FRAMEWORK",
+              "BEGINNER"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Core Skills",
+        "icon": "layers",
+        "note": "Design patterns, trade-offs, non-functional requirements.",
+        "picks": [
+          {
+            "title": "Software Architecture: The Hard Parts",
+            "desc": "Trade-off analysis for modern distributed architectures.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Designing Data-Intensive Applications",
+            "desc": "Replication, partitioning, consistency, streaming.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Enterprise Integration Patterns",
+            "desc": "65 messaging patterns that underpin every integration platform ever built.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Microservices Patterns",
+            "desc": "Decomposition, transaction, query and deployment patterns.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cloud & Platforms",
+        "icon": "cloud",
+        "note": "You will design for at least one hyperscaler. Pick one and go deep.",
+        "picks": [
+          {
+            "title": "AWS Well-Architected Framework",
+            "desc": "Six pillars — operational excellence, security, reliability, performance, cost, sustainability.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Azure Well-Architected Framework",
+            "desc": "Microsoft's equivalent for Azure workloads.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Cloud Native Patterns",
+            "desc": "Designing resilient cloud-first applications.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Certify",
+        "icon": "star",
+        "note": "Optional but a strong signal for senior roles.",
+        "picks": [
+          {
+            "title": "AWS Certified Solutions Architect — Professional",
+            "desc": "Gold-standard certification for cloud solution architects.",
+            "tags": [
+              "COURSE",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Azure Solutions Architect Expert (AZ-305)",
+            "desc": "Microsoft's flagship solution-architect certification.",
+            "tags": [
+              "COURSE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "Architecture is a moving target — read weekly.",
+        "picks": [
+          {
+            "title": "Martin Fowler — bliki",
+            "desc": "Short essays on patterns, practices, and architecture thinking.",
+            "tags": [
+              "BLOG",
+              "ALL"
+            ]
+          },
+          {
+            "title": "The Pragmatic Engineer",
+            "desc": "Inside engineering at Big Tech — architecture, org design, practices.",
+            "tags": [
+              "BLOG",
+              "ALL"
+            ]
+          },
+          {
+            "title": "InfoQ Architects Podcast",
+            "desc": "Candid architecture conversations with senior practitioners.",
+            "tags": [
+              "PODCAST",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "High Scalability",
+            "desc": "How real companies built and scaled their systems.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "enterprise-architect",
+    "label": "Enterprise Architect",
+    "icon": "building",
+    "summary": "Align technology strategy with business capability across the organization. The bridge between C-suite and engineering.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "Understand the role before the frameworks.",
+        "picks": [
+          {
+            "title": "The Software Architect Elevator",
+            "desc": "Redefining the architect role across the penthouse and the engine room.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Building Evolutionary Architectures",
+            "desc": "How architectures adapt to continuous change with fitness functions.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Frameworks",
+        "icon": "grid",
+        "note": "The industry-standard frameworks you will be expected to speak.",
+        "picks": [
+          {
+            "title": "TOGAF 10 Standard",
+            "desc": "The most widely adopted enterprise architecture framework.",
+            "tags": [
+              "FRAMEWORK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Zachman Framework",
+            "desc": "The original ontology for enterprise architecture artifacts.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "ArchiMate",
+            "desc": "Open modeling language for enterprise architecture.",
+            "tags": [
+              "TOOL",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Governance & Strategy",
+        "icon": "shield",
+        "note": "Target states, transition states, standards, and waivers.",
+        "picks": [
+          {
+            "title": "FEAF (Federal EA Framework)",
+            "desc": "Enterprise architecture framework used across US federal agencies.",
+            "tags": [
+              "FRAMEWORK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Data Mesh Principles",
+            "desc": "Decentralized, domain-oriented data architecture.",
+            "tags": [
+              "REFERENCE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Certify",
+        "icon": "star",
+        "note": "",
+        "picks": [
+          {
+            "title": "TOGAF 10 Certification",
+            "desc": "Industry-standard EA certification path (Foundation + Practitioner).",
+            "tags": [
+              "COURSE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "IASA Global",
+            "desc": "Non-profit association for IT architects.",
+            "tags": [
+              "COMMUNITY",
+              "ALL"
+            ]
+          },
+          {
+            "title": "InfoQ Architecture",
+            "desc": "Practitioner articles across architecture and design.",
+            "tags": [
+              "BLOG",
+              "ALL"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "software-architect",
+    "label": "Software Architect",
+    "icon": "code",
+    "summary": "Lead the design of complex applications — styles, boundaries, patterns, and the code that lasts.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "The canon. Read in order if you can.",
+        "picks": [
+          {
+            "title": "Clean Architecture",
+            "desc": "Principles and patterns for structuring long-lived codebases.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Domain-Driven Design",
+            "desc": "Tackling complexity through ubiquitous language and bounded contexts.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Fundamentals of Software Architecture",
+            "desc": "Architectural thinking, styles, characteristics.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Design Patterns",
+        "icon": "layers",
+        "note": "Shared vocabulary between architects and engineers.",
+        "picks": [
+          {
+            "title": "Design Patterns (GoF)",
+            "desc": "The original 23 patterns that shaped a generation of OO design.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Patterns of Enterprise Application Architecture",
+            "desc": "51 enterprise patterns still cited daily.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Refactoring.Guru — Design Patterns",
+            "desc": "Illustrated explanations with code in many languages.",
+            "tags": [
+              "REFERENCE",
+              "BEGINNER"
+            ]
+          },
+          {
+            "title": "Christopher Okhravi — Design Patterns",
+            "desc": "The definitive whiteboard explainer series for the GoF patterns.",
+            "tags": [
+              "YOUTUBE",
+              "BEGINNER"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Distributed Systems",
+        "icon": "network",
+        "note": "Modern software is distributed. Learn to reason about it.",
+        "picks": [
+          {
+            "title": "Software Architecture: The Hard Parts",
+            "desc": "Trade-offs in distributed systems.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Release It!",
+            "desc": "Stability patterns and antipatterns — Circuit Breaker, Bulkhead, Timeouts.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Distributed Systems Patterns",
+            "desc": "WAL, Lease, Gossip — the patterns behind Kafka and Kubernetes.",
+            "tags": [
+              "REFERENCE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practice",
+        "icon": "tool",
+        "note": "Architecture is learned by doing. Diagram, document, decide.",
+        "picks": [
+          {
+            "title": "Structurizr",
+            "desc": "Architecture diagrams as code, built around the C4 model.",
+            "tags": [
+              "TOOL",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Excalidraw",
+            "desc": "Virtual whiteboard with a hand-drawn feel — perfect for early sketches.",
+            "tags": [
+              "TOOL",
+              "BEGINNER"
+            ]
+          },
+          {
+            "title": "arc42 Template",
+            "desc": "A pragmatic template for architecture documentation.",
+            "tags": [
+              "FRAMEWORK",
+              "BEGINNER"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "ByteByteGo",
+            "desc": "Short, beautifully illustrated system-design explainers.",
+            "tags": [
+              "YOUTUBE",
+              "BEGINNER"
+            ]
+          },
+          {
+            "title": "GOTO Conferences",
+            "desc": "Deep architecture talks from senior engineers.",
+            "tags": [
+              "YOUTUBE",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Netflix Tech Blog",
+            "desc": "Deep dives on battle-tested architectures.",
+            "tags": [
+              "BLOG",
+              "ADVANCED"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cloud-architect",
+    "label": "Cloud Architect",
+    "icon": "cloud",
+    "summary": "Design scalable, secure, cost-effective workloads on AWS, Azure, or GCP.",
+    "steps": [
+      {
+        "title": "Cloud Fundamentals",
+        "icon": "book",
+        "note": "Pick one hyperscaler and learn it deeply before branching out.",
+        "picks": [
+          {
+            "title": "AWS Well-Architected Framework",
+            "desc": "Six pillars for AWS workloads.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Azure Well-Architected Framework",
+            "desc": "Microsoft's equivalent for Azure.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Google Cloud Architecture Framework",
+            "desc": "GCP's architectural guidance across five pillars.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Cloud Patterns",
+        "icon": "layers",
+        "note": "",
+        "picks": [
+          {
+            "title": "Microsoft Cloud Design Patterns",
+            "desc": "40+ cloud patterns: Circuit Breaker, Saga, CQRS, Strangler Fig.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Cloud Native Patterns",
+            "desc": "Designing resilient cloud-first applications.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Kubernetes Patterns",
+            "desc": "Reusable design patterns for cloud-native applications.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Operate",
+        "icon": "tool",
+        "note": "An architecture that can't be observed can't be improved.",
+        "picks": [
+          {
+            "title": "Site Reliability Engineering",
+            "desc": "Google's operational playbook for planet-scale systems.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "AWS Architecture Center",
+            "desc": "Hundreds of reference architectures and whitepapers.",
+            "tags": [
+              "REFERENCE",
+              "ALL"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Certify",
+        "icon": "star",
+        "note": "",
+        "picks": [
+          {
+            "title": "AWS Certified Solutions Architect — Professional",
+            "desc": "Gold-standard AWS certification.",
+            "tags": [
+              "COURSE",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Azure Solutions Architect Expert (AZ-305)",
+            "desc": "Microsoft's flagship architect cert.",
+            "tags": [
+              "COURSE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "Azure Architecture Center",
+            "desc": "Reference architectures and best practices.",
+            "tags": [
+              "REFERENCE",
+              "ALL"
+            ]
+          },
+          {
+            "title": "Netflix Tech Blog",
+            "desc": "Battle-tested cloud architectures.",
+            "tags": [
+              "BLOG",
+              "ADVANCED"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "data-architect",
+    "label": "Data Architect",
+    "icon": "database",
+    "summary": "Design the storage, movement, and meaning of data across an organization.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "",
+        "picks": [
+          {
+            "title": "Designing Data-Intensive Applications",
+            "desc": "The definitive guide to data systems.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Data Management Patterns",
+            "desc": "Patterns for data modeling, movement, and management.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Modern Data Stack",
+        "icon": "layers",
+        "note": "",
+        "picks": [
+          {
+            "title": "Data Mesh Principles",
+            "desc": "Decentralized, domain-oriented data architecture.",
+            "tags": [
+              "REFERENCE",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Uber Engineering",
+            "desc": "Architecture posts on real-time and data platforms.",
+            "tags": [
+              "BLOG",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Streaming & Events",
+        "icon": "network",
+        "note": "",
+        "picks": [
+          {
+            "title": "Enterprise Integration Patterns",
+            "desc": "The canonical messaging patterns.",
+            "tags": [
+              "BOOK",
+              "ADVANCED"
+            ]
+          },
+          {
+            "title": "Hussein Nasser — Backend Patterns",
+            "desc": "Deep dives on backend, networking and databases.",
+            "tags": [
+              "YOUTUBE",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Governance",
+        "icon": "shield",
+        "note": "",
+        "picks": [
+          {
+            "title": "Data Mesh Principles",
+            "desc": "Domain ownership, federated governance.",
+            "tags": [
+              "REFERENCE",
+              "ADVANCED"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "High Scalability",
+            "desc": "How real companies built their data systems.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "security-architect",
+    "label": "Security Architect",
+    "icon": "shield",
+    "summary": "Design systems that are secure by default — threat models, zero trust, identity.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "",
+        "picks": [
+          {
+            "title": "OWASP Security Architecture Cheat Sheets",
+            "desc": "Practical security architecture guidance and checklists.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Threat Modelling",
+        "icon": "shield",
+        "note": "STRIDE, attack trees, abuse cases.",
+        "picks": [
+          {
+            "title": "OWASP Security Architecture Cheat Sheets",
+            "desc": "Threat modelling templates.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Zero Trust",
+        "icon": "network",
+        "note": "",
+        "picks": [
+          {
+            "title": "AWS Well-Architected — Security Pillar",
+            "desc": "Security design pillar for AWS.",
+            "tags": [
+              "FRAMEWORK",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Practice",
+        "icon": "tool",
+        "note": "",
+        "picks": [
+          {
+            "title": "OWASP Security Architecture Cheat Sheets",
+            "desc": "Hands-on checklists.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "InfoQ Architecture",
+            "desc": "Security architecture articles.",
+            "tags": [
+              "BLOG",
+              "ALL"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai-architect",
+    "label": "AI / ML Architect",
+    "icon": "spark",
+    "summary": "Design production-grade ML systems and LLM-powered applications with guardrails.",
+    "steps": [
+      {
+        "title": "Foundations",
+        "icon": "book",
+        "note": "ML system design is not the same as ML modelling.",
+        "picks": [
+          {
+            "title": "Designing Machine Learning Systems",
+            "desc": "End-to-end ML system design for production.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Chip Huyen — Blog",
+            "desc": "Essays on ML platforms, LLMOps, and real-time systems.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "MLOps",
+        "icon": "tool",
+        "note": "",
+        "picks": [
+          {
+            "title": "ML Engineering for Production (MLOps)",
+            "desc": "End-to-end ML system design, deployment, monitoring.",
+            "tags": [
+              "COURSE",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Eugene Yan — Applied ML",
+            "desc": "Applied ML systems and recommender architectures.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "LLM Applications",
+        "icon": "spark",
+        "note": "RAG, agents, evals, guardrails.",
+        "picks": [
+          {
+            "title": "Building LLM Powered Applications",
+            "desc": "Patterns for integrating LLMs into real software.",
+            "tags": [
+              "BOOK",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Emerging Patterns for LLM Applications",
+            "desc": "RAG, evals, guardrails, agent orchestration.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "LangChain",
+            "desc": "Framework for composing LLM apps.",
+            "tags": [
+              "TOOL",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "LlamaIndex",
+            "desc": "Data framework for RAG pipelines over private knowledge.",
+            "tags": [
+              "TOOL",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Reference Architectures",
+        "icon": "grid",
+        "note": "",
+        "picks": [
+          {
+            "title": "GenAI Reference Architectures",
+            "desc": "Blueprints for RAG, fine-tuning, and agentic systems.",
+            "tags": [
+              "REFERENCE",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Stay Current",
+        "icon": "trend",
+        "note": "",
+        "picks": [
+          {
+            "title": "Chip Huyen — Blog",
+            "desc": "LLMOps and ML platforms.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          },
+          {
+            "title": "Eugene Yan — Applied ML",
+            "desc": "LLM patterns and recommenders.",
+            "tags": [
+              "BLOG",
+              "INTERMEDIATE"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

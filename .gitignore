@@ -1,0 +1,23 @@
+# Secrets — NEVER commit
+.env
+.env.*
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+node_modules/
+
+# Vercel link metadata
+.vercel
+
+# Agent / assistant metadata
+.claude/
+memory/
+
+# Scratch + submission inbox
+screenshots/
+new_resources.processed.txt
+data/incoming/

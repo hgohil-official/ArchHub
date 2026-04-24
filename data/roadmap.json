@@ -1,0 +1,285 @@
+[
+  {
+    "id": "foundations",
+    "title": "Foundations",
+    "subtitle": "Mindset, responsibilities, communication",
+    "items": [
+      {
+        "label": "What architects actually do",
+        "required": true
+      },
+      {
+        "label": "Stakeholder communication",
+        "required": true
+      },
+      {
+        "label": "Trade-off analysis",
+        "required": true
+      },
+      {
+        "label": "Technical leadership",
+        "required": false
+      },
+      {
+        "label": "Writing Architecture Decision Records (ADRs)",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "patterns",
+    "title": "Design Patterns",
+    "subtitle": "The vocabulary of reusable solutions",
+    "items": [
+      {
+        "label": "GoF classics (creational, structural, behavioral)",
+        "required": true
+      },
+      {
+        "label": "Enterprise patterns (Repository, UoW, Service Layer)",
+        "required": true
+      },
+      {
+        "label": "Integration patterns (messaging, routing)",
+        "required": true
+      },
+      {
+        "label": "Cloud patterns (Circuit Breaker, Saga, CQRS)",
+        "required": true
+      },
+      {
+        "label": "Stability patterns & antipatterns",
+        "required": true
+      },
+      {
+        "label": "Distributed systems patterns (WAL, Lease, Gossip)",
+        "required": false
+      },
+      {
+        "label": "LLM application patterns (RAG, agents, guardrails)",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "software",
+    "title": "Software Architecture",
+    "subtitle": "Patterns, styles, and tactics",
+    "items": [
+      {
+        "label": "Layered / N-tier",
+        "required": true
+      },
+      {
+        "label": "Microservices",
+        "required": true
+      },
+      {
+        "label": "Event-driven",
+        "required": true
+      },
+      {
+        "label": "Hexagonal & Clean",
+        "required": true
+      },
+      {
+        "label": "Modular monolith",
+        "required": false
+      },
+      {
+        "label": "SOLID, DRY, KISS",
+        "required": true
+      },
+      {
+        "label": "Domain-Driven Design",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "solution",
+    "title": "Solution Architecture",
+    "subtitle": "Cross-cutting, end-to-end design",
+    "items": [
+      {
+        "label": "Non-functional requirements",
+        "required": true
+      },
+      {
+        "label": "Capacity & performance modelling",
+        "required": true
+      },
+      {
+        "label": "Integration patterns",
+        "required": true
+      },
+      {
+        "label": "API design & contracts",
+        "required": true
+      },
+      {
+        "label": "Cost modelling",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "enterprise",
+    "title": "Enterprise Architecture",
+    "subtitle": "The business–technology bridge",
+    "items": [
+      {
+        "label": "TOGAF ADM",
+        "required": true
+      },
+      {
+        "label": "Zachman Framework",
+        "required": false
+      },
+      {
+        "label": "Capability modelling",
+        "required": true
+      },
+      {
+        "label": "ArchiMate",
+        "required": false
+      },
+      {
+        "label": "Governance & standards",
+        "required": true
+      },
+      {
+        "label": "Target & transition architectures",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "cloud",
+    "title": "Cloud & Infrastructure",
+    "subtitle": "Run it, scale it, secure it",
+    "items": [
+      {
+        "label": "AWS / Azure / GCP fundamentals",
+        "required": true
+      },
+      {
+        "label": "Kubernetes & containers",
+        "required": true
+      },
+      {
+        "label": "Infrastructure as Code",
+        "required": true
+      },
+      {
+        "label": "Observability (logs, metrics, traces)",
+        "required": true
+      },
+      {
+        "label": "SRE principles",
+        "required": false
+      },
+      {
+        "label": "FinOps basics",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "title": "Data Architecture",
+    "subtitle": "Storage, movement, meaning",
+    "items": [
+      {
+        "label": "OLTP vs OLAP",
+        "required": true
+      },
+      {
+        "label": "Lakehouse patterns",
+        "required": false
+      },
+      {
+        "label": "Event streaming (Kafka)",
+        "required": true
+      },
+      {
+        "label": "CQRS & Event Sourcing",
+        "required": false
+      },
+      {
+        "label": "Data Mesh",
+        "required": false
+      },
+      {
+        "label": "Data governance",
+        "required": true
+      }
+    ]
+  },
+  {
+    "id": "security",
+    "title": "Security Architecture",
+    "subtitle": "Secure by design, not by audit",
+    "items": [
+      {
+        "label": "Threat modelling (STRIDE)",
+        "required": true
+      },
+      {
+        "label": "Zero Trust",
+        "required": true
+      },
+      {
+        "label": "Identity & access (OAuth, OIDC)",
+        "required": true
+      },
+      {
+        "label": "Secrets & key management",
+        "required": true
+      },
+      {
+        "label": "Compliance frameworks",
+        "required": false
+      }
+    ]
+  },
+  {
+    "id": "aiml",
+    "title": "AI / ML / LLM Architecture",
+    "subtitle": "Designing intelligent systems",
+    "items": [
+      {
+        "label": "ML system design basics",
+        "required": true
+      },
+      {
+        "label": "MLOps & model lifecycle",
+        "required": true
+      },
+      {
+        "label": "Feature stores",
+        "required": false
+      },
+      {
+        "label": "RAG architectures",
+        "required": true
+      },
+      {
+        "label": "Agentic patterns",
+        "required": true
+      },
+      {
+        "label": "Model evaluation & guardrails",
+        "required": true
+      },
+      {
+        "label": "Vector databases",
+        "required": true
+      },
+      {
+        "label": "Fine-tuning vs prompting trade-offs",
+        "required": false
+      }
+    ]
+  }
+]

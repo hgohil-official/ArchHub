@@ -1,0 +1,32 @@
+# Secrets — MUST NOT ship
+.env
+.env.*
+*.key
+*.pem
+
+# Server-side workflow tools (not part of the static site)
+enricher.py
+validate.py
+merge.py
+backfill_urls.py
+
+# Submission inbox and research dumps
+new_resources.txt
+new_resources.processed.txt
+data/incoming/
+
+# Dev + agent metadata
+.claude/
+memory/
+
+# Dev-only docs (keep README.md since it's public-safe)
+CLAUDE.md
+RESEARCH_PROMPT.md
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+screenshots/
+.vercel
+node_modules/

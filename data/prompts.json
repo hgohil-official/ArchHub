@@ -1,0 +1,159 @@
+[
+  {
+    "id": "P-REQ",
+    "code": "P-REQ",
+    "title": "Requirements & Discovery",
+    "whenToUse": "Early architecture engagement — before or during design",
+    "audience": "Solution Architects, Business Analysts, Enterprise Architects",
+    "description": "Elicit requirements, generate NFRs, map stakeholder concerns, analyze impact, and build traceability matrices.",
+    "file": "prompt-library/P-REQ-Requirements-Discovery.md",
+    "icon": "target",
+    "prompts": [
+      { "id": "P-REQ-01", "title": "Business Requirements Elicitation" },
+      { "id": "P-REQ-02", "title": "Non-Functional Requirements Generator" },
+      { "id": "P-REQ-03", "title": "Stakeholder Concern Mapper" },
+      { "id": "P-REQ-04", "title": "Requirements-to-Architecture Impact Analyzer" },
+      { "id": "P-REQ-05", "title": "Requirements Traceability Matrix Generator" }
+    ]
+  },
+  {
+    "id": "P-DES",
+    "code": "P-DES",
+    "title": "Architecture Design",
+    "whenToUse": "Solution design phase — after requirements are defined",
+    "audience": "Solution Architects, Cloud Architects, API Architects",
+    "description": "Generate solution architectures, recommend styles, decompose microservices, design APIs, data models, integration patterns, cloud architectures, and security reviews.",
+    "file": "prompt-library/P-DES-Architecture-Design.md",
+    "icon": "layout",
+    "prompts": [
+      { "id": "P-DES-01", "title": "Solution Architecture Generator" },
+      { "id": "P-DES-02", "title": "Architecture Style Recommender" },
+      { "id": "P-DES-03", "title": "Microservices Decomposition" },
+      { "id": "P-DES-04", "title": "API Contract Designer" },
+      { "id": "P-DES-05", "title": "Data Model Designer" },
+      { "id": "P-DES-06", "title": "Integration Pattern Selector" },
+      { "id": "P-DES-07", "title": "Cloud Architecture Designer" },
+      { "id": "P-DES-08", "title": "Security Architecture Reviewer" }
+    ]
+  },
+  {
+    "id": "P-DOC",
+    "code": "P-DOC",
+    "title": "Architecture Documentation",
+    "whenToUse": "During and after design — to generate, improve, or transform documentation",
+    "audience": "Solution Architects, Technical Writers, Enterprise Architects",
+    "description": "Generate SAD sections, ADRs, diagram narratives, executive summaries, architecture changelogs, and cross-team Technical RFCs.",
+    "file": "prompt-library/P-DOC-Architecture-Documentation.md",
+    "icon": "article",
+    "prompts": [
+      { "id": "P-DOC-01", "title": "SAD Section Generator" },
+      { "id": "P-DOC-02", "title": "ADR Writer" },
+      { "id": "P-DOC-03", "title": "Architecture Diagram Description" },
+      { "id": "P-DOC-04", "title": "Executive Architecture Summary" },
+      { "id": "P-DOC-05", "title": "Architecture Changelog / Delta" },
+      { "id": "P-DOC-06", "title": "Technical RFC Drafter" }
+    ]
+  },
+  {
+    "id": "P-REV",
+    "code": "P-REV",
+    "title": "Review & Governance",
+    "whenToUse": "Design reviews, ARB submissions, risk assessments",
+    "audience": "Architecture Review Boards, Lead Architects, Security Architects",
+    "description": "Critique architectures, review ARB submissions, run trade-off analyses, assess risks, analyze compliance gaps, and facilitate pre-mortems.",
+    "file": "prompt-library/P-REV-Review-Governance.md",
+    "icon": "shield",
+    "prompts": [
+      { "id": "P-REV-01", "title": "Architecture Critique" },
+      { "id": "P-REV-02", "title": "ARB Submission Reviewer" },
+      { "id": "P-REV-03", "title": "Trade-off Analyzer" },
+      { "id": "P-REV-04", "title": "Architecture Risk Assessor" },
+      { "id": "P-REV-05", "title": "Compliance Gap Analyzer" },
+      { "id": "P-REV-06", "title": "Architecture Pre-Mortem Facilitator" }
+    ]
+  },
+  {
+    "id": "P-VIZ",
+    "code": "P-VIZ",
+    "title": "Diagramming & Visualization",
+    "whenToUse": "When generating or updating architecture diagrams",
+    "audience": "All Architects, Technical Writers",
+    "description": "Generate C4 diagrams, sequence diagrams, ERDs, and architecture migration visualizations in PlantUML or Mermaid.",
+    "file": "prompt-library/P-VIZ-Diagramming-Visualization.md",
+    "icon": "layout",
+    "prompts": [
+      { "id": "P-VIZ-01", "title": "C4 Model Generator (PlantUML/Mermaid)" },
+      { "id": "P-VIZ-02", "title": "Sequence Diagram Generator" },
+      { "id": "P-VIZ-03", "title": "Entity-Relationship Diagram Generator" },
+      { "id": "P-VIZ-04", "title": "Architecture Migration Diagram" }
+    ]
+  },
+  {
+    "id": "P-AI",
+    "code": "P-AI",
+    "title": "AI-Assisted Architecture Analysis",
+    "whenToUse": "Deep analysis, modernization planning, decision support",
+    "audience": "Solution Architects, Enterprise Architects, Principal Engineers",
+    "description": "Analyze legacy systems, audit tech debt, evaluate build vs. buy, prep for architecture interviews, and solve system design problems.",
+    "file": "prompt-library/P-AI-AI-Analysis.md",
+    "icon": "spark",
+    "prompts": [
+      { "id": "P-AI-01", "title": "Legacy System Modernization Advisor" },
+      { "id": "P-AI-02", "title": "Tech Debt Analyzer" },
+      { "id": "P-AI-03", "title": "Build vs. Buy vs. Borrow Evaluator" },
+      { "id": "P-AI-04", "title": "Architecture Interview Prep" },
+      { "id": "P-AI-05", "title": "System Design Problem Solver" },
+      { "id": "P-AI-06", "title": "Architecture Pattern Recommender" }
+    ]
+  },
+  {
+    "id": "P-EA",
+    "code": "P-EA",
+    "title": "Enterprise Architecture Strategy",
+    "whenToUse": "EA practice management, capability planning, strategic alignment",
+    "audience": "Enterprise Architects, Chief Architects, CTO/CIO Offices",
+    "description": "Capability gap analysis, TOGAF ADM deliverables, architecture principles, tech radars, and digital transformation roadmaps.",
+    "file": "prompt-library/P-EA-Enterprise-Architecture-Strategy.md",
+    "icon": "building",
+    "prompts": [
+      { "id": "P-EA-01", "title": "Business Capability Gap Analyzer" },
+      { "id": "P-EA-02", "title": "TOGAF ADM Phase Deliverable Generator" },
+      { "id": "P-EA-03", "title": "Architecture Principles Generator" },
+      { "id": "P-EA-04", "title": "Technology Radar Builder" },
+      { "id": "P-EA-05", "title": "Digital Transformation Roadmap" }
+    ]
+  },
+  {
+    "id": "P-DEV",
+    "code": "P-DEV",
+    "title": "DevOps & Platform Engineering",
+    "whenToUse": "CI/CD design, platform architecture, observability, cost, and resilience",
+    "audience": "Platform Engineers, DevOps Architects, Site Reliability Engineers",
+    "description": "Design CI/CD pipelines, observability stacks, internal developer platforms, FinOps plans, and DR / chaos engineering programs.",
+    "file": "prompt-library/P-DEV-DevOps-Platform-Engineering.md",
+    "icon": "tool",
+    "prompts": [
+      { "id": "P-DEV-01", "title": "CI/CD Architecture Designer" },
+      { "id": "P-DEV-02", "title": "Observability Architecture Designer" },
+      { "id": "P-DEV-03", "title": "Platform Engineering / IDP Architect" },
+      { "id": "P-DEV-04", "title": "FinOps & Cloud Cost Optimization" },
+      { "id": "P-DEV-05", "title": "Disaster Recovery & Chaos Engineering" }
+    ]
+  },
+  {
+    "id": "P-DOM",
+    "code": "P-DOM",
+    "title": "Domain-Specific Architecture",
+    "whenToUse": "Building architectures for specific industries and domains",
+    "audience": "Solution Architects, Domain Experts, Product Architects",
+    "description": "Industry-specific designs — 3PL/logistics, multi-tenant SaaS, AI/ML platforms, and event-driven commerce.",
+    "file": "prompt-library/P-DOM-Domain-Specific.md",
+    "icon": "grid",
+    "prompts": [
+      { "id": "P-DOM-01", "title": "3PL / Logistics Platform Architect" },
+      { "id": "P-DOM-02", "title": "SaaS Multi-Tenant Architecture" },
+      { "id": "P-DOM-03", "title": "AI/ML Platform Architecture" },
+      { "id": "P-DOM-04", "title": "Event-Driven Commerce Architecture" }
+    ]
+  }
+]

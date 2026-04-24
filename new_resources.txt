@@ -1,0 +1,4 @@
+# URLs to enrich into data/incoming/*.json via `python3 enricher.py`.
+# One URL per line. Blank lines and lines starting with # are ignored.
+# Successfully enriched URLs are moved to new_resources.processed.txt.
+# Failed URLs stay here for retry.

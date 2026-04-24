@@ -1,0 +1,259 @@
+[
+  {
+    "id": "T-SA",
+    "code": "T-SA",
+    "title": "Solution Architecture Documents",
+    "framework": "TOGAF ADM, IEEE 1471, ISO/IEC/IEEE 42010",
+    "audience": "Solution Architects, Enterprise Architects, Technical Leads",
+    "description": "The primary deliverables of a solution architect — SAD, HLD, LLD, system-level architecture, and architecture vision.",
+    "file": "templates/T-SA-Solution-Architecture-Documents.md",
+    "icon": "layout",
+    "artifacts": [
+      { "id": "T-SA-01", "title": "Solution Architecture Document (SAD)" },
+      { "id": "T-SA-02", "title": "High-Level Design (HLD)" },
+      { "id": "T-SA-03", "title": "Low-Level Design (LLD)" },
+      { "id": "T-SA-04", "title": "System Architecture Document" },
+      { "id": "T-SA-05", "title": "Architecture Vision Document" }
+    ]
+  },
+  {
+    "id": "T-ADR",
+    "code": "T-ADR",
+    "title": "Architecture Decision Records",
+    "framework": "Nygard ADR, MADR, AWS ADR Process, Microsoft Azure ADR",
+    "audience": "Solution Architects, Tech Leads, Platform Engineers",
+    "description": "Capture every architecturally significant decision with context, options, and consequences — your system's institutional memory.",
+    "file": "templates/T-ADR-Architecture-Decision-Records.md",
+    "icon": "article",
+    "artifacts": [
+      { "id": "T-ADR-01", "title": "Standard ADR (Nygard Format)" },
+      { "id": "T-ADR-02", "title": "MADR (Markdown ADR)" },
+      { "id": "T-ADR-03", "title": "ADR Log / Decision Register" },
+      { "id": "T-ADR-04", "title": "Technology Selection ADR" }
+    ]
+  },
+  {
+    "id": "T-EA",
+    "code": "T-EA",
+    "title": "Enterprise Architecture Artifacts",
+    "framework": "TOGAF ADM Phases A–H, Zachman Framework, ArchiMate 3.x",
+    "audience": "Enterprise Architects, Chief Architects, EA Practice Leads",
+    "description": "TOGAF-aligned EA catalog — principles, capability maps, application portfolio, standards, roadmaps, and maturity assessments.",
+    "file": "templates/T-EA-Enterprise-Architecture-Artifacts.md",
+    "icon": "building",
+    "artifacts": [
+      { "id": "T-EA-01", "title": "Architecture Principles Catalog" },
+      { "id": "T-EA-02", "title": "Business Capability Map" },
+      { "id": "T-EA-03", "title": "Application Portfolio Catalog" },
+      { "id": "T-EA-04", "title": "Technology Standards Catalog" },
+      { "id": "T-EA-05", "title": "Business Interaction Matrix" },
+      { "id": "T-EA-06", "title": "Application/Data Matrix (CRUD)" },
+      { "id": "T-EA-07", "title": "Architecture Roadmap" },
+      { "id": "T-EA-08", "title": "Capability Assessment" },
+      { "id": "T-EA-09", "title": "EA Maturity Model Assessment" },
+      { "id": "T-EA-10", "title": "Stakeholder Map Matrix" }
+    ]
+  },
+  {
+    "id": "T-ARB",
+    "code": "T-ARB",
+    "title": "Architecture Review & Governance",
+    "framework": "TOGAF Phase F, ISO/IEC 42010, AWS Well-Architected",
+    "audience": "Architecture Review Boards, Enterprise Architects, Solution Architects",
+    "description": "ARB submission packs, review records, review checklists, and compliance assessments for governance at scale.",
+    "file": "templates/T-ARB-Architecture-Review-Governance.md",
+    "icon": "target",
+    "artifacts": [
+      { "id": "T-ARB-01", "title": "ARB Submission Template" },
+      { "id": "T-ARB-02", "title": "Architecture Review Record" },
+      { "id": "T-ARB-03", "title": "Architecture Review Checklist" },
+      { "id": "T-ARB-04", "title": "Architecture Compliance Assessment" }
+    ]
+  },
+  {
+    "id": "T-NFR",
+    "code": "T-NFR",
+    "title": "Non-Functional Requirements",
+    "framework": "ISO/IEC 25010 (SQuaRE), TOGAF NFR Framework, FURPS+",
+    "audience": "Solution Architects, Systems Engineers, QA Architects",
+    "description": "Measurable NFR specs, SLOs and error budgets, and resiliency/fault-tolerance design documents.",
+    "file": "templates/T-NFR-Non-Functional-Requirements.md",
+    "icon": "spark",
+    "artifacts": [
+      { "id": "T-NFR-01", "title": "NFR Specification" },
+      { "id": "T-NFR-02", "title": "SLO Definition" },
+      { "id": "T-NFR-03", "title": "Resiliency & Fault Tolerance Design" }
+    ]
+  },
+  {
+    "id": "T-INT",
+    "code": "T-INT",
+    "title": "Integration Architecture",
+    "framework": "Enterprise Integration Patterns (EIP), AsyncAPI 3.x, OpenAPI 3.x",
+    "audience": "Integration Architects, Solution Architects, API Platform Engineers",
+    "description": "Integration landscape documents, API specs, event-driven designs, and data flow diagrams.",
+    "file": "templates/T-INT-Integration-Architecture.md",
+    "icon": "network",
+    "artifacts": [
+      { "id": "T-INT-01", "title": "Integration Architecture Document" },
+      { "id": "T-INT-02", "title": "API Design Specification" },
+      { "id": "T-INT-03", "title": "Event-Driven Architecture (EDA) Design" },
+      { "id": "T-INT-04", "title": "Data Flow Diagram (DFD)" }
+    ]
+  },
+  {
+    "id": "T-CLD",
+    "code": "T-CLD",
+    "title": "Cloud & Infrastructure Architecture",
+    "framework": "AWS Well-Architected, Azure Landing Zone, GCP Architecture Framework",
+    "audience": "Cloud Architects, Platform Engineers, Solution Architects",
+    "description": "Cloud architecture designs, 6R migration plans, IaC architecture, and Well-Architected reviews.",
+    "file": "templates/T-CLD-Cloud-Infrastructure-Architecture.md",
+    "icon": "cloud",
+    "artifacts": [
+      { "id": "T-CLD-01", "title": "Cloud Architecture Design" },
+      { "id": "T-CLD-02", "title": "Cloud Migration Assessment (6R)" },
+      { "id": "T-CLD-03", "title": "Infrastructure as Code Architecture" },
+      { "id": "T-CLD-04", "title": "Well-Architected Review" }
+    ]
+  },
+  {
+    "id": "T-SEC",
+    "code": "T-SEC",
+    "title": "Security Architecture",
+    "framework": "NIST CSF, OWASP, STRIDE, Zero Trust (NIST SP 800-207)",
+    "audience": "Security Architects, Solution Architects, Cloud Security Engineers",
+    "description": "Security architecture documents, STRIDE threat models, and Zero Trust design blueprints.",
+    "file": "templates/T-SEC-Security-Architecture.md",
+    "icon": "shield",
+    "artifacts": [
+      { "id": "T-SEC-01", "title": "Security Architecture Document" },
+      { "id": "T-SEC-02", "title": "Threat Model (STRIDE)" },
+      { "id": "T-SEC-03", "title": "Zero Trust Architecture Design" }
+    ]
+  },
+  {
+    "id": "T-DA",
+    "code": "T-DA",
+    "title": "Data Architecture",
+    "framework": "DAMA DMBOK, Data Mesh, TOGAF Data Architecture",
+    "audience": "Data Architects, Solution Architects, Data Engineers",
+    "description": "Data architecture documents, conceptual/logical/physical data models, and data governance charters.",
+    "file": "templates/T-DA-Data-Architecture.md",
+    "icon": "database",
+    "artifacts": [
+      { "id": "T-DA-01", "title": "Data Architecture Document" },
+      { "id": "T-DA-02", "title": "Conceptual / Logical / Physical Data Model" },
+      { "id": "T-DA-03", "title": "Data Governance Charter" }
+    ]
+  },
+  {
+    "id": "T-MS",
+    "code": "T-MS",
+    "title": "Microservices & Distributed Systems",
+    "framework": "Domain-Driven Design (DDD), Cloud Native CNCF, Twelve-Factor App",
+    "audience": "Solution Architects, Platform Engineers, Senior Developers",
+    "description": "Microservices architecture, DDD context maps, and per-service design documents.",
+    "file": "templates/T-MS-Microservices-Distributed-Systems.md",
+    "icon": "grid",
+    "artifacts": [
+      { "id": "T-MS-01", "title": "Microservices Architecture Design" },
+      { "id": "T-MS-02", "title": "DDD Context Map" },
+      { "id": "T-MS-03", "title": "Service Design Document (per service)" }
+    ]
+  },
+  {
+    "id": "T-DIA",
+    "code": "T-DIA",
+    "title": "Architecture Diagrams",
+    "framework": "C4 Model, UML 2.x, ArchiMate 3.x",
+    "audience": "All Architects, Technical Writers, Engineering Teams",
+    "description": "C4 L1–L4 templates, current-vs-future state diagrams, deployment diagrams, sequence diagrams, and value chain maps.",
+    "file": "templates/T-DIA-Architecture-Diagrams.md",
+    "icon": "layout",
+    "artifacts": [
+      { "id": "T-DIA-01", "title": "C4 Model Template Set (L1–L4)" },
+      { "id": "T-DIA-02", "title": "Current vs Future State Diagram" },
+      { "id": "T-DIA-03", "title": "Deployment Architecture Diagram" },
+      { "id": "T-DIA-04", "title": "Sequence / Interaction Diagram" },
+      { "id": "T-DIA-05", "title": "Value Chain Diagram" }
+    ]
+  },
+  {
+    "id": "T-AGI",
+    "code": "T-AGI",
+    "title": "Agile & SAFe Architecture",
+    "framework": "SAFe 6.0, Disciplined Agile, Continuous Architecture",
+    "audience": "System Architects, STEs, ART Architects",
+    "description": "Architectural runway plans, PoC/spike plans, and enabling epic templates for SAFe and agile programs.",
+    "file": "templates/T-AGI-Agile-SAFe-Architecture.md",
+    "icon": "dumbbell",
+    "artifacts": [
+      { "id": "T-AGI-01", "title": "Architectural Runway Plan" },
+      { "id": "T-AGI-02", "title": "Architecture Spike / PoC Plan" },
+      { "id": "T-AGI-03", "title": "Enabling Epic / Architectural Enabler" }
+    ]
+  },
+  {
+    "id": "T-PROJ",
+    "code": "T-PROJ",
+    "title": "Project & Transition Artifacts",
+    "framework": "TOGAF ADM Phases A–H, PMI PMBOK, PRINCE2",
+    "audience": "Enterprise Architects, Program Architects, PMOs",
+    "description": "Statement of Architecture Work, RfAW, Architecture Contract, and Implementation & Migration Plan.",
+    "file": "templates/T-PROJ-Project-Transition-Artifacts.md",
+    "icon": "target",
+    "artifacts": [
+      { "id": "T-PROJ-01", "title": "Statement of Architecture Work" },
+      { "id": "T-PROJ-02", "title": "Request for Architecture Work (RfAW)" },
+      { "id": "T-PROJ-03", "title": "Architecture Contract" },
+      { "id": "T-PROJ-04", "title": "Implementation & Migration Plan" }
+    ]
+  },
+  {
+    "id": "T-PAT",
+    "code": "T-PAT",
+    "title": "Pattern & Reference Architecture",
+    "framework": "TOGAF ABB/SBB, Gang of Four, Cloud Design Patterns, EIP",
+    "audience": "Enterprise Architects, Principal Engineers, Architecture Practice Leads",
+    "description": "Pattern definitions, reference architecture documents, and architecture building blocks (ABB).",
+    "file": "templates/T-PAT-Pattern-Reference-Architecture.md",
+    "icon": "layers",
+    "artifacts": [
+      { "id": "T-PAT-01", "title": "Architecture Pattern Definition" },
+      { "id": "T-PAT-02", "title": "Reference Architecture Document" },
+      { "id": "T-PAT-03", "title": "Architecture Building Block (ABB)" }
+    ]
+  },
+  {
+    "id": "T-OPS",
+    "code": "T-OPS",
+    "title": "Operations, Runbooks & SRE",
+    "framework": "Google SRE, ITIL 4, AWS Well-Architected (Operational Excellence)",
+    "audience": "Solution Architects, SREs, Platform Engineers, On-Call Leads",
+    "description": "Production runbooks, incident response playbooks, blameless post-mortems, DR plans, and on-call charters.",
+    "file": "templates/T-OPS-Operations-Runbooks.md",
+    "icon": "tool",
+    "artifacts": [
+      { "id": "T-OPS-01", "title": "Operational Runbook" },
+      { "id": "T-OPS-02", "title": "Incident Response Playbook" },
+      { "id": "T-OPS-03", "title": "Blameless Post-Mortem" },
+      { "id": "T-OPS-04", "title": "Disaster Recovery (DR) Plan" },
+      { "id": "T-OPS-05", "title": "On-Call Rotation & Service Ownership Charter" }
+    ]
+  },
+  {
+    "id": "T-RFC",
+    "code": "T-RFC",
+    "title": "Technical RFC",
+    "framework": "IETF RFC, Rust RFC, Python PEP, Google Design Docs",
+    "audience": "Staff+ Engineers, Solution Architects, Principal Architects",
+    "description": "Cross-team Request-for-Comments template and reviewer checklist — invite critique before design lock-in.",
+    "file": "templates/T-RFC-Technical-RFC.md",
+    "icon": "article",
+    "artifacts": [
+      { "id": "T-RFC-01", "title": "Technical RFC Template" },
+      { "id": "T-RFC-02", "title": "RFC Review Checklist" }
+    ]
+  }
+]

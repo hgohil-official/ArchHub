@@ -1,0 +1,38 @@
+[
+  { "id": "home",              "label": "Home",                  "icon": "home",     "kind": "special", "group": "top" },
+  { "id": "career-path",       "label": "Career Path Guide",     "icon": "target",   "kind": "special", "group": "top" },
+  { "id": "templates",         "label": "Templates",             "icon": "article",  "kind": "special", "group": "top" },
+  { "id": "prompts",           "label": "Prompt Library",        "icon": "spark",    "kind": "special", "group": "top" },
+
+  { "id": "books",             "label": "Books",                 "icon": "book",     "kind": "type",   "match": "Book",       "group": "format" },
+  { "id": "courses",           "label": "Courses & Certs",       "icon": "grad",     "kind": "type",   "match": "Course",     "group": "format" },
+  { "id": "frameworks",        "label": "Frameworks",            "icon": "grid",     "kind": "type",   "match": "Framework",  "group": "format" },
+  { "id": "reference",         "label": "Reference Architectures","icon": "layout",  "kind": "type",   "match": "Reference",  "group": "format" },
+  { "id": "tools",             "label": "Tools",                 "icon": "tool",     "kind": "type",   "match": "Tool",       "group": "format" },
+  { "id": "youtube",           "label": "YouTube / Videos",      "icon": "play",     "kind": "type",   "match": "YouTube",    "group": "format" },
+  { "id": "podcasts",          "label": "Podcasts",              "icon": "mic",      "kind": "type",   "match": "Podcast",    "group": "format" },
+  { "id": "blogs",             "label": "Blogs & Newsletters",   "icon": "article",  "kind": "type",   "match": "Blog",       "group": "format" },
+  { "id": "communities",       "label": "Communities",           "icon": "users",    "kind": "type",   "match": "Community",  "group": "format" },
+  { "id": "conferences",       "label": "Conferences",           "icon": "mic2",     "kind": "type",   "match": "Conference", "group": "format" },
+  { "id": "katas",             "label": "Katas & Practice",      "icon": "dumbbell", "kind": "type",   "match": "Kata",       "group": "format" },
+  { "id": "gh-repos",          "label": "GitHub Repos",          "icon": "github",   "kind": "type",   "match": "GH Repo",    "group": "format" },
+
+  { "id": "software",          "label": "Software Architecture",    "icon": "code",     "kind": "domain", "match": "Software",    "group": "practice" },
+  { "id": "solution",          "label": "Solution Architecture",    "icon": "target",   "kind": "domain", "match": "Solution",    "group": "practice" },
+  { "id": "enterprise",        "label": "Enterprise Architecture",  "icon": "building", "kind": "domain", "match": "Enterprise",  "group": "practice" },
+  { "id": "cloud",             "label": "Cloud Architecture",       "icon": "cloud",    "kind": "domain", "match": "Cloud",       "group": "practice" },
+  { "id": "data",              "label": "Data Architecture",        "icon": "database", "kind": "domain", "match": "Data",        "group": "practice" },
+  { "id": "security",          "label": "Security Architecture",    "icon": "shield",   "kind": "domain", "match": "Security",    "group": "practice" },
+  { "id": "aiml",              "label": "AI / ML / LLM",            "icon": "spark",    "kind": "domain", "match": "AI/ML",       "group": "practice" },
+  { "id": "integration",       "label": "Integration",              "icon": "network",  "kind": "domain", "match": "Integration", "group": "practice" },
+
+  { "id": "system-design",     "label": "System Design",            "icon": "layout",   "kind": "domain", "match": "System Design",       "group": "concept" },
+  { "id": "distributed",       "label": "Distributed Systems",      "icon": "network",  "kind": "domain", "match": "Distributed Systems", "group": "concept" },
+  { "id": "microservices",     "label": "Microservices",            "icon": "grid",     "kind": "domain", "match": "Microservices",       "group": "concept" },
+  { "id": "event-driven",      "label": "Event-Driven",             "icon": "spark",    "kind": "domain", "match": "Event-Driven",        "group": "concept" },
+  { "id": "ddd",               "label": "Domain-Driven Design",     "icon": "layers",   "kind": "domain", "match": "DDD",                 "group": "concept" },
+  { "id": "api-design",        "label": "API Design",               "icon": "code",     "kind": "domain", "match": "API Design",          "group": "concept" },
+  { "id": "patterns",          "label": "Design Patterns",          "icon": "layers",   "kind": "domain", "match": "Design Patterns",     "group": "concept" },
+
+  { "id": "saved",             "label": "Saved",                 "icon": "bookmark", "kind": "special", "group": "bottom" }
+]

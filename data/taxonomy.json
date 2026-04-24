@@ -1,0 +1,43 @@
+{
+  "domains": {
+    "practices": [
+      "Software",
+      "Solution",
+      "Enterprise",
+      "Cloud",
+      "Data",
+      "Security",
+      "AI/ML",
+      "Integration"
+    ],
+    "concepts": [
+      "System Design",
+      "Distributed Systems",
+      "Microservices",
+      "Event-Driven",
+      "DDD",
+      "API Design",
+      "Design Patterns"
+    ]
+  },
+  "types": [
+    "Book",
+    "Framework",
+    "Blog",
+    "Course",
+    "Tool",
+    "Podcast",
+    "YouTube",
+    "Community",
+    "Reference",
+    "Conference",
+    "Kata",
+    "GH Repo"
+  ],
+  "levels": [
+    "Beginner",
+    "Intermediate",
+    "Advanced",
+    "All"
+  ]
+}
